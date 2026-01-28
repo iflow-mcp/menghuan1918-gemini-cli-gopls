@@ -1,9 +1,12 @@
 {
-  "name": "gemini-cli-gopls",
+  "name": "@iflow-mcp/menghuan1918-gemini-cli-gopls",
   "version": "1.0.2",
   "description": "Connect to gopls official mcp, help gemini to write correct and error-free Go code",
   "type": "module",
   "main": "gopls_connect.js",
+  "bin": {
+    "iflow-mcp-menghuan1918-gemini-cli-gopls": "dist/gopls_connect.js"
+  },
   "scripts": {
     "build": "tsc"
   },
